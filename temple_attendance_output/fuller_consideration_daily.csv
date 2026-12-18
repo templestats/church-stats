@@ -16075,168 +16075,615 @@ date,temple,endowments,living,scope,geography
 2026-12-15,Wichita Kansas Temple,41,0,state,Kansas
 2026-12-15,Winter Quarters Nebraska Temple,47,1,state,Nebraska
 2026-12-15,Yorba Linda California Temple,133,0,state,California
-2026-12-16,Aba Nigeria Temple,63,14,country,Nigeria
-2026-12-16,Abidjan Ivory Coast Temple,51,3,country,Ivory Coast
-2026-12-16,Accra Ghana Temple,181,6,country,Ghana
-2026-12-16,Albuquerque New Mexico Temple,44,0,state,New Mexico
-2026-12-16,Anchorage Alaska Temple,38,0,state,Alaska
-2026-12-16,Apia Samoa Temple,260,8,country,Samoa
-2026-12-16,Arequipa Peru Temple,12,0,country,Peru
-2026-12-16,Atlanta Georgia Temple,93,0,state,Georgia
-2026-12-16,Auckland New Zealand Temple,182,1,country,New Zealand
-2026-12-16,Bangkok Thailand Temple,32,5,country,Thailand
+2026-12-16,Aba Nigeria Temple,74,17,country,Nigeria
+2026-12-16,Abidjan Ivory Coast Temple,53,3,country,Ivory Coast
+2026-12-16,Accra Ghana Temple,187,6,country,Ghana
+2026-12-16,Adelaide Australia Temple,58,0,country,Australia
+2026-12-16,Alabang Philippines Temple,107,9,country,Philippines
+2026-12-16,Albuquerque New Mexico Temple,61,0,state,New Mexico
+2026-12-16,Anchorage Alaska Temple,61,0,state,Alaska
+2026-12-16,Antofagasta Chile Temple,42,0,country,Chile
+2026-12-16,Apia Samoa Temple,416,18,country,Samoa
+2026-12-16,Arequipa Peru Temple,21,1,country,Peru
+2026-12-16,Asunción Paraguay Temple,29,4,country,Paraguay
+2026-12-16,Atlanta Georgia Temple,137,0,state,Georgia
+2026-12-16,Auckland New Zealand Temple,332,1,country,New Zealand
+2026-12-16,Bacolod Philippines Temple,85,2,country,Philippines
+2026-12-16,Bangkok Thailand Temple,96,15,country,Thailand
 2026-12-16,Baton Rouge Louisiana Temple,64,0,state,Louisiana
-2026-12-16,Bentonville Arkansas Temple,111,0,state,Arkansas
-2026-12-16,Bern Switzerland Temple,36,0,country,Switzerland
-2026-12-16,Billings Montana Temple,42,0,state,Montana
+2026-12-16,Belo Horizonte Brazil Temple,49,0,country,Brazil
+2026-12-16,Belém Brazil Temple,10,0,country,Brazil
+2026-12-16,Bentonville Arkansas Temple,170,0,state,Arkansas
+2026-12-16,Bern Switzerland Temple,56,0,country,Switzerland
+2026-12-16,Billings Montana Temple,70,0,state,Montana
 2026-12-16,Birmingham Alabama Temple,77,0,state,Alabama
-2026-12-16,Bogotá Colombia Temple,175,1,country,Colombia
-2026-12-16,Boise Idaho Temple,272,0,state,Idaho
-2026-12-16,Boston Massachusetts Temple,100,0,state,Massachusetts
-2026-12-16,Bountiful Utah Temple,291,0,state,Utah
-2026-12-16,Brigham City Utah Temple,303,1,state,Utah
-2026-12-16,Brisbane Australia Temple,176,0,country,Australia
-2026-12-16,Buenos Aires Argentina Temple,66,0,country,Argentina
-2026-12-16,Burley Idaho Temple,173,0,state,Idaho
-2026-12-16,Calgary Alberta Temple,72,0,country,Canada
-2026-12-16,Campinas Brazil Temple,85,0,country,Brazil
+2026-12-16,Bogotá Colombia Temple,211,2,country,Colombia
+2026-12-16,Boise Idaho Temple,308,0,state,Idaho
+2026-12-16,Boston Massachusetts Temple,125,0,state,Massachusetts
+2026-12-16,Bountiful Utah Temple,468,3,state,Utah
+2026-12-16,Brasília Brazil Temple,33,0,country,Brazil
+2026-12-16,Brigham City Utah Temple,354,1,state,Utah
+2026-12-16,Brisbane Australia Temple,270,0,country,Australia
+2026-12-16,Buenos Aires Argentina Temple,121,0,country,Argentina
+2026-12-16,Burley Idaho Temple,234,1,state,Idaho
+2026-12-16,Calgary Alberta Temple,115,0,country,Canada
+2026-12-16,Campinas Brazil Temple,138,1,country,Brazil
 2026-12-16,Caracas Venezuela Temple,16,2,country,Venezuela
-2026-12-16,Cardston Alberta Temple,163,1,country,Canada
-2026-12-16,Cebu City Philippines Temple,99,8,country,Philippines
-2026-12-16,Cedar City Utah Temple,204,0,state,Utah
-2026-12-16,Chicago Illinois Temple,77,0,state,Illinois
-2026-12-16,Cochabamba Bolivia Temple,81,7,country,Bolivia
-2026-12-16,Cody Wyoming Temple,40,0,state,Wyoming
-2026-12-16,Columbia River Washington Temple,163,2,state,Washington
-2026-12-16,Columbia South Carolina Temple,132,0,state,South Carolina
-2026-12-16,Columbus Ohio Temple,76,0,state,Ohio
-2026-12-16,Concepción Chile Temple,35,0,country,Chile
-2026-12-16,Copenhagen Denmark Temple,24,0,country,Denmark
-2026-12-16,Curitiba Brazil Temple,40,0,country,Brazil
-2026-12-16,Córdoba Argentina Temple,4,0,country,Argentina
-2026-12-16,Dallas Texas Temple,307,0,state,Texas
-2026-12-16,Denver Colorado Temple,303,0,state,Colorado
-2026-12-16,Deseret Peak Utah Temple,161,0,state,Utah
-2026-12-16,Draper Utah Temple,298,0,state,Utah
+2026-12-16,Cardston Alberta Temple,257,3,country,Canada
+2026-12-16,Cebu City Philippines Temple,153,19,country,Philippines
+2026-12-16,Cedar City Utah Temple,291,0,state,Utah
+2026-12-16,Chicago Illinois Temple,91,0,state,Illinois
+2026-12-16,Ciudad Juárez Mexico Temple,46,0,country,Mexico
+2026-12-16,Cleveland Ohio Temple,39,0,state,Ohio
+2026-12-16,Cobán Guatemala Temple,24,0,country,Guatemala
+2026-12-16,Cochabamba Bolivia Temple,213,11,country,Bolivia
+2026-12-16,Cody Wyoming Temple,60,0,state,Wyoming
+2026-12-16,Colonia Juárez Chihuahua Mexico Temple,17,0,country,Mexico
+2026-12-16,Columbia River Washington Temple,207,2,state,Washington
+2026-12-16,Columbia South Carolina Temple,197,0,state,South Carolina
+2026-12-16,Columbus Ohio Temple,86,0,state,Ohio
+2026-12-16,Concepción Chile Temple,68,1,country,Chile
+2026-12-16,Copenhagen Denmark Temple,36,0,country,Denmark
+2026-12-16,Curitiba Brazil Temple,128,1,country,Brazil
+2026-12-16,Córdoba Argentina Temple,8,0,country,Argentina
+2026-12-16,Dallas Texas Temple,367,1,state,Texas
+2026-12-16,Davao Philippines Temple,102,7,country,Philippines
+2026-12-16,Denver Colorado Temple,343,0,state,Colorado
+2026-12-16,Deseret Peak Utah Temple,255,1,state,Utah
+2026-12-16,Detroit Michigan Temple,13,0,state,Michigan
+2026-12-16,Draper Utah Temple,477,3,state,Utah
 2026-12-16,Durban South Africa Temple,40,6,country,South Africa
-2026-12-16,Edmonton Alberta Temple,103,0,country,Canada
-2026-12-16,Ephraim Utah Temple,156,0,state,Utah
-2026-12-16,Farmington New Mexico Temple,66,0,state,New Mexico
-2026-12-16,Feather River California Temple,27,0,state,California
-2026-12-16,Fort Collins Colorado Temple,114,0,state,Colorado
-2026-12-16,Fortaleza Brazil Temple,7,0,country,Brazil
-2026-12-16,Frankfurt Germany Temple,80,0,country,Germany
+2026-12-16,Edmonton Alberta Temple,124,0,country,Canada
+2026-12-16,Elko Nevada Temple,47,0,state,Nevada
+2026-12-16,Ephraim Utah Temple,212,0,state,Utah
+2026-12-16,Farmington New Mexico Temple,97,0,state,New Mexico
+2026-12-16,Feather River California Temple,43,0,state,California
+2026-12-16,Fort Collins Colorado Temple,135,0,state,Colorado
+2026-12-16,Fort Lauderdale Florida Temple,31,0,state,Florida
+2026-12-16,Fortaleza Brazil Temple,110,1,country,Brazil
+2026-12-16,Frankfurt Germany Temple,122,0,country,Germany
 2026-12-16,Freiberg Germany Temple,23,0,country,Germany
-2026-12-16,Fresno California Temple,68,0,state,California
-2026-12-16,Gilbert Arizona Temple,332,0,state,Arizona
-2026-12-16,Grand Junction Colorado Temple,49,0,state,Colorado
-2026-12-16,Guatemala City Guatemala Temple,16,0,country,Guatemala
-2026-12-16,Guayaquil Ecuador Temple,37,1,country,Ecuador
-2026-12-16,Hamilton New Zealand Temple,118,2,country,New Zealand
+2026-12-16,Fresno California Temple,92,0,state,California
+2026-12-16,Gilbert Arizona Temple,451,2,state,Arizona
+2026-12-16,Grand Junction Colorado Temple,73,0,state,Colorado
+2026-12-16,Guadalajara Mexico Temple,7,0,country,Mexico
+2026-12-16,Guatemala City Guatemala Temple,78,2,country,Guatemala
+2026-12-16,Guayaquil Ecuador Temple,92,1,country,Ecuador
+2026-12-16,Hamilton New Zealand Temple,228,3,country,New Zealand
 2026-12-16,Harare Zimbabwe Temple,36,5,country,Zimbabwe
-2026-12-16,Hartford Connecticut Temple,27,0,state,Connecticut
-2026-12-16,Helena Montana Temple,30,0,state,Montana
-2026-12-16,Helsinki Finland Temple,15,0,country,Finland
-2026-12-16,Houston Texas Temple,235,0,state,Texas
-2026-12-16,Idaho Falls Idaho Temple,490,0,state,Idaho
-2026-12-16,Indianapolis Indiana Temple,117,0,state,Indiana
+2026-12-16,Hartford Connecticut Temple,38,0,state,Connecticut
+2026-12-16,Helena Montana Temple,62,0,state,Montana
+2026-12-16,Helsinki Finland Temple,38,0,country,Finland
+2026-12-16,Hong Kong China Temple,93,0,country,Hong Kong
+2026-12-16,Houston Texas Temple,292,0,state,Texas
+2026-12-16,Idaho Falls Idaho Temple,729,1,state,Idaho
+2026-12-16,Indianapolis Indiana Temple,155,0,state,Indiana
 2026-12-16,Johannesburg South Africa Temple,78,0,country,South Africa
-2026-12-16,Jordan River Utah Temple,937,1,state,Utah
-2026-12-16,Kansas City Missouri Temple,130,0,state,Missouri
-2026-12-16,Kinshasa Democratic Republic of the Congo Temple,106,32,country,Democratic Republic of the Congo
+2026-12-16,Jordan River Utah Temple,1295,2,state,Utah
+2026-12-16,Kansas City Missouri Temple,176,0,state,Missouri
+2026-12-16,Kinshasa Democratic Republic of the Congo Temple,108,32,country,Democratic Republic of the Congo
 2026-12-16,Kyiv Ukraine Temple,3,1,country,Ukraine
-2026-12-16,Laie Hawaii Temple,151,1,state,Hawaii
-2026-12-16,Las Vegas Nevada Temple,233,0,state,Nevada
-2026-12-16,Layton Utah Temple,423,1,state,Utah
-2026-12-16,Lima Peru Los Olivos Temple,97,3,country,Peru
-2026-12-16,Lima Peru Temple,80,3,country,Peru
-2026-12-16,Lindon Utah Temple,565,1,state,Utah
+2026-12-16,Laie Hawaii Temple,290,3,state,Hawaii
+2026-12-16,Las Vegas Nevada Temple,294,1,state,Nevada
+2026-12-16,Layton Utah Temple,542,2,state,Utah
+2026-12-16,Lima Peru Los Olivos Temple,121,5,country,Peru
+2026-12-16,Lima Peru Temple,100,3,country,Peru
+2026-12-16,Lindon Utah Temple,853,2,state,Utah
 2026-12-16,Lisbon Portugal Temple,74,0,country,Portugal
-2026-12-16,Logan Utah Temple,610,0,state,Utah
-2026-12-16,London England Temple,86,0,country,United Kingdom
+2026-12-16,Logan Utah Temple,855,3,state,Utah
+2026-12-16,London England Temple,99,0,country,United Kingdom
+2026-12-16,Los Angeles California Temple,61,0,state,California
 2026-12-16,Louisville Kentucky Temple,70,0,state,Kentucky
-2026-12-16,Madrid Spain Temple,75,1,country,Spain
-2026-12-16,Manila Philippines Temple,127,3,country,Philippines
-2026-12-16,Manti Utah Temple,152,0,state,Utah
-2026-12-16,McAllen Texas Temple,78,0,state,Texas
+2026-12-16,Lubbock Texas Temple,17,0,state,Texas
+2026-12-16,Madrid Spain Temple,104,2,country,Spain
+2026-12-16,Manaus Brazil Temple,68,2,country,Brazil
+2026-12-16,Manila Philippines Temple,191,5,country,Philippines
+2026-12-16,Manti Utah Temple,163,0,state,Utah
+2026-12-16,McAllen Texas Temple,113,0,state,Texas
 2026-12-16,Medford Oregon Temple,70,0,state,Oregon
-2026-12-16,Melbourne Australia Temple,75,0,country,Australia
-2026-12-16,Meridian Idaho Temple,251,0,state,Idaho
-2026-12-16,Mesa Arizona Temple,263,1,state,Arizona
-2026-12-16,Mexico City Mexico Temple,207,7,country,Mexico
-2026-12-16,Monterrey Mexico Temple,15,0,country,Mexico
-2026-12-16,Montevideo Uruguay Temple,60,0,country,Uruguay
-2026-12-16,Monticello Utah Temple,31,0,state,Utah
-2026-12-16,Montpelier Idaho Temple,76,0,state,Idaho
-2026-12-16,Moses Lake Washington Temple,39,0,state,Washington
-2026-12-16,Mount Timpanogos Utah Temple,682,0,state,Utah
-2026-12-16,Mérida Mexico Temple,1,0,country,Mexico
+2026-12-16,Melbourne Australia Temple,124,0,country,Australia
+2026-12-16,Mendoza Argentina Temple,33,1,country,Argentina
+2026-12-16,Meridian Idaho Temple,336,1,state,Idaho
+2026-12-16,Mesa Arizona Temple,383,1,state,Arizona
+2026-12-16,Mexico City Mexico Temple,386,8,country,Mexico
+2026-12-16,Miraflores Guatemala City Guatemala Temple,64,2,country,Guatemala
+2026-12-16,Modesto California Temple,42,0,state,California
+2026-12-16,Monterrey Mexico Temple,33,1,country,Mexico
+2026-12-16,Montevideo Uruguay Temple,84,0,country,Uruguay
+2026-12-16,Monticello Utah Temple,39,0,state,Utah
+2026-12-16,Montpelier Idaho Temple,133,0,state,Idaho
+2026-12-16,Montreal Quebec Temple,39,0,country,Canada
+2026-12-16,Moses Lake Washington Temple,55,0,state,Washington
+2026-12-16,Mount Timpanogos Utah Temple,938,2,state,Utah
+2026-12-16,Mérida Mexico Temple,41,8,country,Mexico
 2026-12-16,Nairobi Kenya Temple,82,5,country,Kenya
-2026-12-16,Nashville Tennessee Temple,97,1,state,Tennessee
-2026-12-16,Nauvoo Illinois Temple,73,0,state,Illinois
-2026-12-16,Newport Beach California Temple,116,0,state,California
-2026-12-16,Nuku'alofa Tonga Temple,3,1,country,Tonga
-2026-12-16,Oakland California Temple,129,0,state,California
-2026-12-16,Oaxaca Mexico Temple,0,0,country,Mexico
-2026-12-16,Ogden Utah Temple,447,3,state,Utah
-2026-12-16,Oklahoma City Oklahoma Temple,132,0,state,Oklahoma
-2026-12-16,Oquirrh Mountain Utah Temple,376,0,state,Utah
-2026-12-16,Orem Utah Temple,563,0,state,Utah
-2026-12-16,Papeete Tahiti Temple,111,1,country,French Polynesia
-2026-12-16,Paris France Temple,120,0,country,France
-2026-12-16,Payson Utah Temple,623,2,state,Utah
-2026-12-16,Perth Australia Temple,81,2,country,Australia
-2026-12-16,Phoenix Arizona Temple,161,0,state,Arizona
-2026-12-16,Pocatello Idaho Temple,278,0,state,Idaho
-2026-12-16,Portland Oregon Temple,149,0,state,Oregon
-2026-12-16,Porto Alegre Brazil Temple,14,0,country,Brazil
-2026-12-16,Preston England Temple,202,1,country,United Kingdom
-2026-12-16,Provo City Center Temple,652,1,state,Utah
-2026-12-16,Puebla Mexico Temple,71,3,country,Mexico
-2026-12-16,Quetzaltenango Guatemala Temple,7,0,country,Guatemala
-2026-12-16,Quito Ecuador Temple,31,1,country,Ecuador
-2026-12-16,Raleigh North Carolina Temple,85,0,state,North Carolina
-2026-12-16,Recife Brazil Temple,173,0,country,Brazil
-2026-12-16,Red Cliffs Utah Temple,376,1,state,Utah
-2026-12-16,Redlands California Temple,147,0,state,California
-2026-12-16,Reno Nevada Temple,53,0,state,Nevada
-2026-12-16,Rexburg Idaho Temple,466,2,state,Idaho
-2026-12-16,Richmond Virginia Temple,160,0,state,Virginia
-2026-12-16,Rome Italy Temple,68,0,country,Italy
-2026-12-16,Sacramento California Temple,91,0,state,California
+2026-12-16,Nashville Tennessee Temple,141,2,state,Tennessee
+2026-12-16,Nauvoo Illinois Temple,79,0,state,Illinois
+2026-12-16,Newport Beach California Temple,191,2,state,California
+2026-12-16,Nuku'alofa Tonga Temple,39,1,country,Tonga
+2026-12-16,Oakland California Temple,149,0,state,California
+2026-12-16,Oaxaca Mexico Temple,2,0,country,Mexico
+2026-12-16,Ogden Utah Temple,642,4,state,Utah
+2026-12-16,Oklahoma City Oklahoma Temple,220,0,state,Oklahoma
+2026-12-16,Oquirrh Mountain Utah Temple,625,1,state,Utah
+2026-12-16,Orem Utah Temple,848,1,state,Utah
+2026-12-16,Pago Pago American Samoa Temple,50,0,country,American Samoa
+2026-12-16,Palmyra New York Temple,10,0,state,New York
+2026-12-16,Papeete Tahiti Temple,203,1,country,French Polynesia
+2026-12-16,Paris France Temple,139,0,country,France
+2026-12-16,Payson Utah Temple,909,4,state,Utah
+2026-12-16,Perth Australia Temple,156,2,country,Australia
+2026-12-16,Phnom Penh Cambodia Temple,17,2,country,Cambodia
+2026-12-16,Phoenix Arizona Temple,266,0,state,Arizona
+2026-12-16,Pocatello Idaho Temple,348,0,state,Idaho
+2026-12-16,Portland Oregon Temple,184,0,state,Oregon
+2026-12-16,Porto Alegre Brazil Temple,96,2,country,Brazil
+2026-12-16,Praia Cape Verde Temple,0,0,country,Cape Verde
+2026-12-16,Preston England Temple,273,2,country,United Kingdom
+2026-12-16,Provo City Center Temple,1018,2,state,Utah
+2026-12-16,Puebla Mexico Temple,104,3,country,Mexico
+2026-12-16,Quetzaltenango Guatemala Temple,17,0,country,Guatemala
+2026-12-16,Quito Ecuador Temple,37,1,country,Ecuador
+2026-12-16,Raleigh North Carolina Temple,167,1,state,North Carolina
+2026-12-16,Recife Brazil Temple,228,0,country,Brazil
+2026-12-16,Red Cliffs Utah Temple,549,1,state,Utah
+2026-12-16,Redlands California Temple,187,0,state,California
+2026-12-16,Reno Nevada Temple,83,0,state,Nevada
+2026-12-16,Rexburg Idaho Temple,650,4,state,Idaho
+2026-12-16,Richmond Virginia Temple,183,0,state,Virginia
+2026-12-16,Rio de Janeiro Brazil Temple,24,0,country,Brazil
+2026-12-16,Rome Italy Temple,75,0,country,Italy
+2026-12-16,Sacramento California Temple,109,0,state,California
 2026-12-16,Salta Argentina Temple,18,1,country,Argentina
-2026-12-16,San Antonio Texas Temple,202,0,state,Texas
-2026-12-16,San Diego California Temple,188,0,state,California
-2026-12-16,San José Costa Rica Temple,38,0,country,Costa Rica
-2026-12-16,San Salvador El Salvador Temple,20,1,country,El Salvador
-2026-12-16,Santiago Chile Temple,126,1,country,Chile
-2026-12-16,Santo Domingo Dominican Republic Temple,0,0,country,Dominican Republic
-2026-12-16,Saratoga Springs Utah Temple,326,0,state,Utah
-2026-12-16,Seattle Washington Temple,85,0,state,Washington
-2026-12-16,Seoul Korea Temple,68,0,country,South Korea
-2026-12-16,Snowflake Arizona Temple,128,1,state,Arizona
-2026-12-16,Spokane Washington Temple,201,1,state,Washington
-2026-12-16,St. George Utah Temple,475,0,state,Utah
+2026-12-16,Salvador Brazil Temple,44,0,country,Brazil
+2026-12-16,San Antonio Texas Temple,255,0,state,Texas
+2026-12-16,San Diego California Temple,293,1,state,California
+2026-12-16,San José Costa Rica Temple,45,1,country,Costa Rica
+2026-12-16,San Juan Puerto Rico Temple,52,0,country,Puerto Rico
+2026-12-16,San Pedro Sula Honduras Temple,19,0,country,Honduras
+2026-12-16,San Salvador El Salvador Temple,33,3,country,El Salvador
+2026-12-16,Santiago Chile Temple,196,1,country,Chile
+2026-12-16,Santo Domingo Dominican Republic Temple,2,0,country,Dominican Republic
+2026-12-16,Sapporo Japan Temple,28,0,country,Japan
+2026-12-16,Saratoga Springs Utah Temple,582,2,state,Utah
+2026-12-16,Seattle Washington Temple,100,0,state,Washington
+2026-12-16,Seoul Korea Temple,101,0,country,South Korea
+2026-12-16,Snowflake Arizona Temple,176,1,state,Arizona
+2026-12-16,Spokane Washington Temple,241,1,state,Washington
+2026-12-16,St. George Utah Temple,641,0,state,Utah
+2026-12-16,St. Louis Missouri Temple,18,0,state,Missouri
 2026-12-16,St. Paul Minnesota Temple,76,0,state,Minnesota
-2026-12-16,Star Valley Wyoming Temple,79,0,state,Wyoming
-2026-12-16,Sydney Australia Temple,72,0,country,Australia
-2026-12-16,Syracuse Utah Temple,208,0,state,Utah
-2026-12-16,São Paulo Brazil Temple,114,1,country,Brazil
-2026-12-16,Taipei Taiwan Temple,57,1,country,Taiwan
-2026-12-16,Taylorsville Utah Temple,647,1,state,Utah
-2026-12-16,Tegucigalpa Honduras Temple,6,3,country,Honduras
-2026-12-16,The Gila Valley Arizona Temple,137,0,state,Arizona
+2026-12-16,Star Valley Wyoming Temple,111,0,state,Wyoming
+2026-12-16,Sydney Australia Temple,119,1,country,Australia
+2026-12-16,Syracuse Utah Temple,279,0,state,Utah
+2026-12-16,São Paulo Brazil Temple,281,5,country,Brazil
+2026-12-16,Taipei Taiwan Temple,78,1,country,Taiwan
+2026-12-16,Tallahassee Florida Temple,30,0,state,Florida
+2026-12-16,Tampico Mexico Temple,31,0,country,Mexico
+2026-12-16,Taylorsville Utah Temple,900,1,state,Utah
+2026-12-16,Tegucigalpa Honduras Temple,19,3,country,Honduras
+2026-12-16,The Gila Valley Arizona Temple,156,0,state,Arizona
 2026-12-16,The Hague Netherlands Temple,3,0,country,Netherlands
+2026-12-16,Tijuana Mexico Temple,8,0,country,Mexico
+2026-12-16,Tokyo Japan Temple,47,0,country,Japan
 2026-12-16,Toronto Ontario Temple,104,0,country,Canada
-2026-12-16,Trujillo Peru Temple,59,1,country,Peru
-2026-12-16,Tucson Arizona Temple,87,0,state,Arizona
-2026-12-16,Twin Falls Idaho Temple,162,0,state,Idaho
+2026-12-16,Torreón Mexico Temple,69,0,country,Mexico
+2026-12-16,Trujillo Peru Temple,74,2,country,Peru
+2026-12-16,Tucson Arizona Temple,106,0,state,Arizona
+2026-12-16,Tuxtla Gutiérrez Mexico Temple,18,2,country,Mexico
+2026-12-16,Twin Falls Idaho Temple,179,0,state,Idaho
 2026-12-16,Urdaneta Philippines Temple,324,6,country,Philippines
-2026-12-16,Vancouver British Columbia Temple,96,0,country,Canada
-2026-12-16,Veracruz Mexico Temple,0,0,country,Mexico
-2026-12-16,Vernal Utah Temple,216,1,state,Utah
-2026-12-16,Villahermosa Mexico Temple,25,0,country,Mexico
-2026-12-16,Willamette Valley Oregon Temple,113,0,state,Oregon
-2026-12-16,Winter Quarters Nebraska Temple,61,0,state,Nebraska
+2026-12-16,Vancouver British Columbia Temple,103,0,country,Canada
+2026-12-16,Veracruz Mexico Temple,7,0,country,Mexico
+2026-12-16,Vernal Utah Temple,266,1,state,Utah
+2026-12-16,Villahermosa Mexico Temple,41,0,country,Mexico
+2026-12-16,Washington D.C. Temple,79,2,state,Maryland
+2026-12-16,Wichita Kansas Temple,32,0,state,Kansas
+2026-12-16,Willamette Valley Oregon Temple,142,0,state,Oregon
+2026-12-16,Winter Quarters Nebraska Temple,94,0,state,Nebraska
 2026-12-16,Yigo Guam Temple,24,3,country,Guam
-2026-12-16,Yorba Linda California Temple,132,0,state,California
+2026-12-16,Yorba Linda California Temple,211,2,state,California
+2026-12-17,Aba Nigeria Temple,27,4,country,Nigeria
+2026-12-17,Abidjan Ivory Coast Temple,49,2,country,Ivory Coast
+2026-12-17,Accra Ghana Temple,203,5,country,Ghana
+2026-12-17,Adelaide Australia Temple,36,0,country,Australia
+2026-12-17,Alabang Philippines Temple,207,5,country,Philippines
+2026-12-17,Albuquerque New Mexico Temple,138,0,state,New Mexico
+2026-12-17,Anchorage Alaska Temple,99,0,state,Alaska
+2026-12-17,Antofagasta Chile Temple,132,1,country,Chile
+2026-12-17,Apia Samoa Temple,416,23,country,Samoa
+2026-12-17,Arequipa Peru Temple,62,2,country,Peru
+2026-12-17,Asunción Paraguay Temple,50,0,country,Paraguay
+2026-12-17,Atlanta Georgia Temple,130,0,state,Georgia
+2026-12-17,Auckland New Zealand Temple,303,0,country,New Zealand
+2026-12-17,Bacolod Philippines Temple,176,4,country,Philippines
+2026-12-17,Bahía Blanca Argentina Temple,57,2,country,Argentina
+2026-12-17,Bangkok Thailand Temple,96,1,country,Thailand
+2026-12-17,Barranquilla Colombia Temple,25,1,country,Colombia
+2026-12-17,Baton Rouge Louisiana Temple,15,0,state,Louisiana
+2026-12-17,Belo Horizonte Brazil Temple,81,1,country,Brazil
+2026-12-17,Belém Brazil Temple,28,0,country,Brazil
+2026-12-17,Bentonville Arkansas Temple,203,0,state,Arkansas
+2026-12-17,Bern Switzerland Temple,60,0,country,Switzerland
+2026-12-17,Billings Montana Temple,60,0,state,Montana
+2026-12-17,Birmingham Alabama Temple,55,1,state,Alabama
+2026-12-17,Bogotá Colombia Temple,179,0,country,Colombia
+2026-12-17,Boise Idaho Temple,447,1,state,Idaho
+2026-12-17,Bountiful Utah Temple,562,4,state,Utah
+2026-12-17,Brasília Brazil Temple,79,2,country,Brazil
+2026-12-17,Brigham City Utah Temple,370,1,state,Utah
+2026-12-17,Brisbane Australia Temple,273,1,country,Australia
+2026-12-17,Buenos Aires Argentina Temple,99,4,country,Argentina
+2026-12-17,Calgary Alberta Temple,171,1,country,Canada
+2026-12-17,Campinas Brazil Temple,230,0,country,Brazil
+2026-12-17,Caracas Venezuela Temple,84,15,country,Venezuela
+2026-12-17,Cardston Alberta Temple,344,1,country,Canada
+2026-12-17,Casper Wyoming Temple,97,0,state,Wyoming
+2026-12-17,Cebu City Philippines Temple,174,8,country,Philippines
+2026-12-17,Cedar City Utah Temple,225,0,state,Utah
+2026-12-17,Chicago Illinois Temple,75,0,state,Illinois
+2026-12-17,Ciudad Juárez Mexico Temple,34,0,country,Mexico
+2026-12-17,Cleveland Ohio Temple,61,0,state,Ohio
+2026-12-17,Cochabamba Bolivia Temple,218,6,country,Bolivia
+2026-12-17,Cody Wyoming Temple,55,0,state,Wyoming
+2026-12-17,Columbia River Washington Temple,186,0,state,Washington
+2026-12-17,Columbia South Carolina Temple,165,0,state,South Carolina
+2026-12-17,Columbus Ohio Temple,96,1,state,Ohio
+2026-12-17,Concepción Chile Temple,42,2,country,Chile
+2026-12-17,Copenhagen Denmark Temple,53,0,country,Denmark
+2026-12-17,Curitiba Brazil Temple,213,0,country,Brazil
+2026-12-17,Córdoba Argentina Temple,47,4,country,Argentina
+2026-12-17,Dallas Texas Temple,295,0,state,Texas
+2026-12-17,Davao Philippines Temple,102,5,country,Philippines
+2026-12-17,Denver Colorado Temple,342,0,state,Colorado
+2026-12-17,Deseret Peak Utah Temple,248,0,state,Utah
+2026-12-17,Detroit Michigan Temple,97,0,state,Michigan
+2026-12-17,Draper Utah Temple,563,1,state,Utah
+2026-12-17,Durban South Africa Temple,55,10,country,South Africa
+2026-12-17,Edmonton Alberta Temple,138,1,country,Canada
+2026-12-17,Elko Nevada Temple,78,0,state,Nevada
+2026-12-17,Ephraim Utah Temple,221,0,state,Utah
+2026-12-17,Farmington New Mexico Temple,78,0,state,New Mexico
+2026-12-17,Feather River California Temple,107,1,state,California
+2026-12-17,Fort Collins Colorado Temple,92,0,state,Colorado
+2026-12-17,Fort Lauderdale Florida Temple,53,0,state,Florida
+2026-12-17,Fortaleza Brazil Temple,50,0,country,Brazil
+2026-12-17,Frankfurt Germany Temple,158,1,country,Germany
+2026-12-17,Freiberg Germany Temple,35,0,country,Germany
+2026-12-17,Fresno California Temple,113,2,state,California
+2026-12-17,Fukuoka Japan Temple,42,0,country,Japan
+2026-12-17,Gilbert Arizona Temple,464,1,state,Arizona
+2026-12-17,Grand Junction Colorado Temple,108,0,state,Colorado
+2026-12-17,Guadalajara Mexico Temple,15,3,country,Mexico
+2026-12-17,Guatemala City Guatemala Temple,101,1,country,Guatemala
+2026-12-17,Guayaquil Ecuador Temple,71,0,country,Ecuador
+2026-12-17,Halifax Nova Scotia Temple,12,0,country,Canada
+2026-12-17,Hamilton New Zealand Temple,182,0,country,New Zealand
+2026-12-17,Harare Zimbabwe Temple,63,4,country,Zimbabwe
+2026-12-17,Helena Montana Temple,70,2,state,Montana
+2026-12-17,Helsinki Finland Temple,40,0,country,Finland
+2026-12-17,Hermosillo Sonora Mexico Temple,9,0,country,Mexico
+2026-12-17,Hong Kong China Temple,137,0,country,Hong Kong
+2026-12-17,Houston Texas Temple,236,1,state,Texas
+2026-12-17,Idaho Falls Idaho Temple,877,1,state,Idaho
+2026-12-17,Indianapolis Indiana Temple,26,0,state,Indiana
+2026-12-17,Johannesburg South Africa Temple,106,15,country,South Africa
+2026-12-17,Jordan River Utah Temple,1272,5,state,Utah
+2026-12-17,Kansas City Missouri Temple,230,0,state,Missouri
+2026-12-17,Kinshasa Democratic Republic of the Congo Temple,75,5,country,Democratic Republic of the Congo
+2026-12-17,Laie Hawaii Temple,91,0,state,Hawaii
+2026-12-17,Las Vegas Nevada Temple,264,1,state,Nevada
+2026-12-17,Layton Utah Temple,641,3,state,Utah
+2026-12-17,Lima Peru Los Olivos Temple,58,3,country,Peru
+2026-12-17,Lima Peru Temple,99,2,country,Peru
+2026-12-17,Lindon Utah Temple,920,1,state,Utah
+2026-12-17,Lisbon Portugal Temple,51,0,country,Portugal
+2026-12-17,Logan Utah Temple,831,1,state,Utah
+2026-12-17,London England Temple,118,0,country,United Kingdom
+2026-12-17,Los Angeles California Temple,175,0,state,California
+2026-12-17,Louisville Kentucky Temple,21,0,state,Kentucky
+2026-12-17,Lubbock Texas Temple,53,0,state,Texas
+2026-12-17,Madrid Spain Temple,106,1,country,Spain
+2026-12-17,Managua Nicaragua Temple,57,2,country,Nicaragua
+2026-12-17,Manaus Brazil Temple,47,1,country,Brazil
+2026-12-17,Manila Philippines Temple,209,0,country,Philippines
+2026-12-17,Manti Utah Temple,173,0,state,Utah
+2026-12-17,Medford Oregon Temple,125,1,state,Oregon
+2026-12-17,Melbourne Australia Temple,134,0,country,Australia
+2026-12-17,Memphis Tennessee Temple,116,0,state,Tennessee
+2026-12-17,Mendoza Argentina Temple,61,0,country,Argentina
+2026-12-17,Meridian Idaho Temple,396,4,state,Idaho
+2026-12-17,Mesa Arizona Temple,347,0,state,Arizona
+2026-12-17,Mexico City Mexico Temple,607,10,country,Mexico
+2026-12-17,Miraflores Guatemala City Guatemala Temple,48,0,country,Guatemala
+2026-12-17,Modesto California Temple,61,1,state,California
+2026-12-17,Monterrey Mexico Temple,62,2,country,Mexico
+2026-12-17,Montevideo Uruguay Temple,92,3,country,Uruguay
+2026-12-17,Monticello Utah Temple,41,0,state,Utah
+2026-12-17,Montpelier Idaho Temple,131,0,state,Idaho
+2026-12-17,Montreal Quebec Temple,117,0,country,Canada
+2026-12-17,Moses Lake Washington Temple,48,0,state,Washington
+2026-12-17,Mount Timpanogos Utah Temple,976,7,state,Utah
+2026-12-17,Mérida Mexico Temple,3,0,country,Mexico
+2026-12-17,Nairobi Kenya Temple,104,10,country,Kenya
+2026-12-17,Nashville Tennessee Temple,33,0,state,Tennessee
+2026-12-17,Nauvoo Illinois Temple,109,1,state,Illinois
+2026-12-17,Newport Beach California Temple,183,1,state,California
+2026-12-17,Nuku'alofa Tonga Temple,93,0,country,Tonga
+2026-12-17,Oakland California Temple,124,1,state,California
+2026-12-17,Oaxaca Mexico Temple,26,0,country,Mexico
+2026-12-17,Ogden Utah Temple,752,0,state,Utah
+2026-12-17,Okinawa Japan Temple,120,0,country,Japan
+2026-12-17,Oklahoma City Oklahoma Temple,220,0,state,Oklahoma
+2026-12-17,Oquirrh Mountain Utah Temple,515,0,state,Utah
+2026-12-17,Orem Utah Temple,956,4,state,Utah
+2026-12-17,Pago Pago American Samoa Temple,49,1,country,American Samoa
+2026-12-17,Palmyra New York Temple,64,0,state,New York
+2026-12-17,Papeete Tahiti Temple,227,0,country,French Polynesia
+2026-12-17,Paris France Temple,116,0,country,France
+2026-12-17,Payson Utah Temple,855,3,state,Utah
+2026-12-17,Perth Australia Temple,88,0,country,Australia
+2026-12-17,Philadelphia Pennsylvania Temple,110,1,state,Pennsylvania
+2026-12-17,Phnom Penh Cambodia Temple,14,2,country,Cambodia
+2026-12-17,Phoenix Arizona Temple,217,0,state,Arizona
+2026-12-17,Pittsburgh Pennsylvania Temple,100,0,state,Pennsylvania
+2026-12-17,Pocatello Idaho Temple,364,1,state,Idaho
+2026-12-17,Port-au-Prince Haiti Temple,6,0,country,Haiti
+2026-12-17,Portland Oregon Temple,246,0,state,Oregon
+2026-12-17,Porto Alegre Brazil Temple,102,3,country,Brazil
+2026-12-17,Praia Cape Verde Temple,10,3,country,Cape Verde
+2026-12-17,Preston England Temple,250,0,country,United Kingdom
+2026-12-17,Provo City Center Temple,986,2,state,Utah
+2026-12-17,Puebla Mexico Temple,109,3,country,Mexico
+2026-12-17,Quetzaltenango Guatemala Temple,103,4,country,Guatemala
+2026-12-17,Quito Ecuador Temple,84,2,country,Ecuador
+2026-12-17,Raleigh North Carolina Temple,168,1,state,North Carolina
+2026-12-17,Recife Brazil Temple,179,0,country,Brazil
+2026-12-17,Red Cliffs Utah Temple,608,1,state,Utah
+2026-12-17,Redlands California Temple,159,1,state,California
+2026-12-17,Reno Nevada Temple,82,0,state,Nevada
+2026-12-17,Rexburg Idaho Temple,618,4,state,Idaho
+2026-12-17,Richmond Virginia Temple,148,0,state,Virginia
+2026-12-17,Rio de Janeiro Brazil Temple,35,2,country,Brazil
+2026-12-17,Rome Italy Temple,47,0,country,Italy
+2026-12-17,Sacramento California Temple,144,1,state,California
+2026-12-17,Salta Argentina Temple,69,4,country,Argentina
+2026-12-17,Salvador Brazil Temple,63,0,country,Brazil
+2026-12-17,San Antonio Texas Temple,270,0,state,Texas
+2026-12-17,San Diego California Temple,272,2,state,California
+2026-12-17,San José Costa Rica Temple,75,2,country,Costa Rica
+2026-12-17,San Juan Puerto Rico Temple,26,0,country,Puerto Rico
+2026-12-17,San Pedro Sula Honduras Temple,1,0,country,Honduras
+2026-12-17,San Salvador El Salvador Temple,32,1,country,El Salvador
+2026-12-17,Santiago Chile Temple,216,2,country,Chile
+2026-12-17,Santo Domingo Dominican Republic Temple,2,1,country,Dominican Republic
+2026-12-17,Sapporo Japan Temple,130,0,country,Japan
+2026-12-17,Saratoga Springs Utah Temple,546,4,state,Utah
+2026-12-17,Seattle Washington Temple,110,0,state,Washington
+2026-12-17,Seoul Korea Temple,137,0,country,South Korea
+2026-12-17,Snowflake Arizona Temple,231,1,state,Arizona
+2026-12-17,Spokane Washington Temple,210,0,state,Washington
+2026-12-17,St. George Utah Temple,626,0,state,Utah
+2026-12-17,St. Louis Missouri Temple,54,0,state,Missouri
+2026-12-17,St. Paul Minnesota Temple,76,0,state,Minnesota
+2026-12-17,Star Valley Wyoming Temple,122,0,state,Wyoming
+2026-12-17,Sydney Australia Temple,100,1,country,Australia
+2026-12-17,Syracuse Utah Temple,320,1,state,Utah
+2026-12-17,São Paulo Brazil Temple,312,2,country,Brazil
+2026-12-17,Taipei Taiwan Temple,57,0,country,Taiwan
+2026-12-17,Tallahassee Florida Temple,113,0,state,Florida
+2026-12-17,Tampico Mexico Temple,45,0,country,Mexico
+2026-12-17,Taylorsville Utah Temple,1010,2,state,Utah
+2026-12-17,Tegucigalpa Honduras Temple,110,14,country,Honduras
+2026-12-17,The Gila Valley Arizona Temple,161,2,state,Arizona
+2026-12-17,The Hague Netherlands Temple,9,0,country,Netherlands
+2026-12-17,Tijuana Mexico Temple,18,0,country,Mexico
+2026-12-17,Tokyo Japan Temple,285,0,country,Japan
+2026-12-17,Toronto Ontario Temple,118,1,country,Canada
+2026-12-17,Torreón Mexico Temple,67,0,country,Mexico
+2026-12-17,Trujillo Peru Temple,14,0,country,Peru
+2026-12-17,Tucson Arizona Temple,136,0,state,Arizona
+2026-12-17,Tuxtla Gutiérrez Mexico Temple,12,2,country,Mexico
+2026-12-17,Twin Falls Idaho Temple,257,1,state,Idaho
+2026-12-17,Urdaneta Philippines Temple,216,12,country,Philippines
+2026-12-17,Vancouver British Columbia Temple,19,0,country,Canada
+2026-12-17,Veracruz Mexico Temple,54,2,country,Mexico
+2026-12-17,Vernal Utah Temple,273,0,state,Utah
+2026-12-17,Villahermosa Mexico Temple,17,0,country,Mexico
+2026-12-17,Washington D.C. Temple,326,3,state,Maryland
+2026-12-17,Willamette Valley Oregon Temple,122,0,state,Oregon
+2026-12-17,Winnipeg Manitoba Temple,50,0,country,Canada
+2026-12-17,Winter Quarters Nebraska Temple,40,0,state,Nebraska
+2026-12-17,Yigo Guam Temple,11,0,country,Guam
+2026-12-17,Yorba Linda California Temple,150,0,state,California
+2026-12-18,Aba Nigeria Temple,34,8,country,Nigeria
+2026-12-18,Abidjan Ivory Coast Temple,47,4,country,Ivory Coast
+2026-12-18,Accra Ghana Temple,120,7,country,Ghana
+2026-12-18,Alabang Philippines Temple,96,3,country,Philippines
+2026-12-18,Albuquerque New Mexico Temple,41,0,state,New Mexico
+2026-12-18,Anchorage Alaska Temple,43,0,state,Alaska
+2026-12-18,Antofagasta Chile Temple,65,2,country,Chile
+2026-12-18,Apia Samoa Temple,208,12,country,Samoa
+2026-12-18,Arequipa Peru Temple,38,0,country,Peru
+2026-12-18,Asunción Paraguay Temple,5,0,country,Paraguay
+2026-12-18,Atlanta Georgia Temple,74,2,state,Georgia
+2026-12-18,Auckland New Zealand Temple,241,1,country,New Zealand
+2026-12-18,Bacolod Philippines Temple,88,0,country,Philippines
+2026-12-18,Bahía Blanca Argentina Temple,31,1,country,Argentina
+2026-12-18,Barranquilla Colombia Temple,8,0,country,Colombia
+2026-12-18,Baton Rouge Louisiana Temple,26,0,state,Louisiana
+2026-12-18,Belo Horizonte Brazil Temple,60,0,country,Brazil
+2026-12-18,Belém Brazil Temple,1,0,country,Brazil
+2026-12-18,Bentonville Arkansas Temple,121,1,state,Arkansas
+2026-12-18,Bern Switzerland Temple,39,0,country,Switzerland
+2026-12-18,Billings Montana Temple,48,0,state,Montana
+2026-12-18,Bogotá Colombia Temple,88,2,country,Colombia
+2026-12-18,Boise Idaho Temple,160,0,state,Idaho
+2026-12-18,Boston Massachusetts Temple,84,1,state,Massachusetts
+2026-12-18,Bountiful Utah Temple,202,1,state,Utah
+2026-12-18,Brasília Brazil Temple,15,0,country,Brazil
+2026-12-18,Brigham City Utah Temple,170,1,state,Utah
+2026-12-18,Brisbane Australia Temple,116,0,country,Australia
+2026-12-18,Buenos Aires Argentina Temple,54,3,country,Argentina
+2026-12-18,Burley Idaho Temple,132,0,state,Idaho
+2026-12-18,Calgary Alberta Temple,100,0,country,Canada
+2026-12-18,Campinas Brazil Temple,71,1,country,Brazil
+2026-12-18,Caracas Venezuela Temple,55,11,country,Venezuela
+2026-12-18,Cardston Alberta Temple,129,0,country,Canada
+2026-12-18,Cebu City Philippines Temple,124,3,country,Philippines
+2026-12-18,Cedar City Utah Temple,94,0,state,Utah
+2026-12-18,Chicago Illinois Temple,31,1,state,Illinois
+2026-12-18,Ciudad Juárez Mexico Temple,50,0,country,Mexico
+2026-12-18,Cleveland Ohio Temple,48,0,state,Ohio
+2026-12-18,Cochabamba Bolivia Temple,158,13,country,Bolivia
+2026-12-18,Cody Wyoming Temple,35,0,state,Wyoming
+2026-12-18,Columbia River Washington Temple,106,1,state,Washington
+2026-12-18,Columbus Ohio Temple,30,0,state,Ohio
+2026-12-18,Concepción Chile Temple,19,0,country,Chile
+2026-12-18,Córdoba Argentina Temple,35,2,country,Argentina
+2026-12-18,Dallas Texas Temple,127,1,state,Texas
+2026-12-18,Davao Philippines Temple,68,4,country,Philippines
+2026-12-18,Denver Colorado Temple,125,0,state,Colorado
+2026-12-18,Deseret Peak Utah Temple,152,0,state,Utah
+2026-12-18,Detroit Michigan Temple,68,0,state,Michigan
+2026-12-18,Draper Utah Temple,159,0,state,Utah
+2026-12-18,Edmonton Alberta Temple,76,0,country,Canada
+2026-12-18,Elko Nevada Temple,26,0,state,Nevada
+2026-12-18,Ephraim Utah Temple,79,0,state,Utah
+2026-12-18,Farmington New Mexico Temple,75,0,state,New Mexico
+2026-12-18,Feather River California Temple,30,0,state,California
+2026-12-18,Fort Collins Colorado Temple,72,1,state,Colorado
+2026-12-18,Fort Lauderdale Florida Temple,53,1,state,Florida
+2026-12-18,Fortaleza Brazil Temple,44,12,country,Brazil
+2026-12-18,Frankfurt Germany Temple,45,0,country,Germany
+2026-12-18,Freiberg Germany Temple,46,0,country,Germany
+2026-12-18,Fresno California Temple,70,0,state,California
+2026-12-18,Fukuoka Japan Temple,42,0,country,Japan
+2026-12-18,Gilbert Arizona Temple,193,0,state,Arizona
+2026-12-18,Grand Junction Colorado Temple,49,0,state,Colorado
+2026-12-18,Guatemala City Guatemala Temple,11,0,country,Guatemala
+2026-12-18,Guayaquil Ecuador Temple,12,0,country,Ecuador
+2026-12-18,Halifax Nova Scotia Temple,15,0,country,Canada
+2026-12-18,Hamilton New Zealand Temple,119,0,country,New Zealand
+2026-12-18,Harare Zimbabwe Temple,64,4,country,Zimbabwe
+2026-12-18,Hartford Connecticut Temple,55,0,state,Connecticut
+2026-12-18,Helena Montana Temple,28,0,state,Montana
+2026-12-18,Hermosillo Sonora Mexico Temple,41,2,country,Mexico
+2026-12-18,Hong Kong China Temple,80,0,country,Hong Kong
+2026-12-18,Houston Texas Temple,121,0,state,Texas
+2026-12-18,Idaho Falls Idaho Temple,304,3,state,Idaho
+2026-12-18,Indianapolis Indiana Temple,89,1,state,Indiana
+2026-12-18,Johannesburg South Africa Temple,89,0,country,South Africa
+2026-12-18,Jordan River Utah Temple,605,3,state,Utah
+2026-12-18,Kansas City Missouri Temple,148,2,state,Missouri
+2026-12-18,Kinshasa Democratic Republic of the Congo Temple,68,16,country,Democratic Republic of the Congo
+2026-12-18,Kyiv Ukraine Temple,0,0,country,Ukraine
+2026-12-18,Laie Hawaii Temple,141,0,state,Hawaii
+2026-12-18,Las Vegas Nevada Temple,85,0,state,Nevada
+2026-12-18,Layton Utah Temple,269,1,state,Utah
+2026-12-18,Lima Peru Los Olivos Temple,23,3,country,Peru
+2026-12-18,Lima Peru Temple,58,0,country,Peru
+2026-12-18,Lindon Utah Temple,380,1,state,Utah
+2026-12-18,Logan Utah Temple,350,0,state,Utah
+2026-12-18,Los Angeles California Temple,94,0,state,California
+2026-12-18,Louisville Kentucky Temple,84,0,state,Kentucky
+2026-12-18,Lubbock Texas Temple,35,0,state,Texas
+2026-12-18,Madrid Spain Temple,55,0,country,Spain
+2026-12-18,Managua Nicaragua Temple,44,0,country,Nicaragua
+2026-12-18,Manila Philippines Temple,93,7,country,Philippines
+2026-12-18,Manti Utah Temple,81,0,state,Utah
+2026-12-18,Medford Oregon Temple,45,0,state,Oregon
+2026-12-18,Melbourne Australia Temple,70,0,country,Australia
+2026-12-18,Mendoza Argentina Temple,52,0,country,Argentina
+2026-12-18,Meridian Idaho Temple,168,0,state,Idaho
+2026-12-18,Mesa Arizona Temple,168,0,state,Arizona
+2026-12-18,Mexico City Mexico Temple,354,14,country,Mexico
+2026-12-18,Miraflores Guatemala City Guatemala Temple,40,2,country,Guatemala
+2026-12-18,Modesto California Temple,49,0,state,California
+2026-12-18,Monterrey Mexico Temple,41,1,country,Mexico
+2026-12-18,Montevideo Uruguay Temple,18,1,country,Uruguay
+2026-12-18,Monticello Utah Temple,18,0,state,Utah
+2026-12-18,Montpelier Idaho Temple,101,0,state,Idaho
+2026-12-18,Montreal Quebec Temple,39,0,country,Canada
+2026-12-18,Moses Lake Washington Temple,36,0,state,Washington
+2026-12-18,Mount Timpanogos Utah Temple,446,0,state,Utah
+2026-12-18,Mérida Mexico Temple,8,0,country,Mexico
+2026-12-18,Nairobi Kenya Temple,68,0,country,Kenya
+2026-12-18,Nashville Tennessee Temple,78,1,state,Tennessee
+2026-12-18,Nauvoo Illinois Temple,46,0,state,Illinois
+2026-12-18,Newport Beach California Temple,73,0,state,California
+2026-12-18,Oakland California Temple,69,1,state,California
+2026-12-18,Oaxaca Mexico Temple,1,0,country,Mexico
+2026-12-18,Ogden Utah Temple,253,0,state,Utah
+2026-12-18,Oklahoma City Oklahoma Temple,106,2,state,Oklahoma
+2026-12-18,Oquirrh Mountain Utah Temple,222,0,state,Utah
+2026-12-18,Orem Utah Temple,330,1,state,Utah
+2026-12-18,Papeete Tahiti Temple,156,9,country,French Polynesia
+2026-12-18,Paris France Temple,42,0,country,France
+2026-12-18,Payson Utah Temple,333,0,state,Utah
+2026-12-18,Perth Australia Temple,66,0,country,Australia
+2026-12-18,Philadelphia Pennsylvania Temple,64,4,state,Pennsylvania
+2026-12-18,Phoenix Arizona Temple,115,0,state,Arizona
+2026-12-18,Pittsburgh Pennsylvania Temple,20,0,state,Pennsylvania
+2026-12-18,Pocatello Idaho Temple,189,1,state,Idaho
+2026-12-18,Port-au-Prince Haiti Temple,4,0,country,Haiti
+2026-12-18,Portland Oregon Temple,129,1,state,Oregon
+2026-12-18,Preston England Temple,63,0,country,United Kingdom
+2026-12-18,Provo City Center Temple,418,0,state,Utah
+2026-12-18,Puebla Mexico Temple,41,0,country,Mexico
+2026-12-18,Quetzaltenango Guatemala Temple,78,3,country,Guatemala
+2026-12-18,Quito Ecuador Temple,68,0,country,Ecuador
+2026-12-18,Raleigh North Carolina Temple,131,0,state,North Carolina
+2026-12-18,Recife Brazil Temple,28,0,country,Brazil
+2026-12-18,Red Cliffs Utah Temple,211,0,state,Utah
+2026-12-18,Redlands California Temple,78,0,state,California
+2026-12-18,Reno Nevada Temple,44,0,state,Nevada
+2026-12-18,Rexburg Idaho Temple,314,0,state,Idaho
+2026-12-18,Richmond Virginia Temple,79,0,state,Virginia
+2026-12-18,Rome Italy Temple,24,0,country,Italy
+2026-12-18,Sacramento California Temple,70,1,state,California
+2026-12-18,Salta Argentina Temple,11,2,country,Argentina
+2026-12-18,Salvador Brazil Temple,88,1,country,Brazil
+2026-12-18,San Antonio Texas Temple,88,0,state,Texas
+2026-12-18,San Diego California Temple,113,3,state,California
+2026-12-18,San Juan Puerto Rico Temple,52,0,country,Puerto Rico
+2026-12-18,San Pedro Sula Honduras Temple,24,1,country,Honduras
+2026-12-18,San Salvador El Salvador Temple,40,1,country,El Salvador
+2026-12-18,Santiago Chile Temple,57,0,country,Chile
+2026-12-18,Santo Domingo Dominican Republic Temple,0,0,country,Dominican Republic
+2026-12-18,Sapporo Japan Temple,42,0,country,Japan
+2026-12-18,Saratoga Springs Utah Temple,204,1,state,Utah
+2026-12-18,Seattle Washington Temple,46,1,state,Washington
+2026-12-18,Seoul Korea Temple,22,0,country,South Korea
+2026-12-18,Snowflake Arizona Temple,84,0,state,Arizona
+2026-12-18,Spokane Washington Temple,104,0,state,Washington
+2026-12-18,St. George Utah Temple,174,1,state,Utah
+2026-12-18,St. Louis Missouri Temple,87,0,state,Missouri
+2026-12-18,St. Paul Minnesota Temple,85,0,state,Minnesota
+2026-12-18,Star Valley Wyoming Temple,50,0,state,Wyoming
+2026-12-18,Sydney Australia Temple,58,2,country,Australia
+2026-12-18,Syracuse Utah Temple,171,0,state,Utah
+2026-12-18,São Paulo Brazil Temple,62,6,country,Brazil
+2026-12-18,Taipei Taiwan Temple,16,0,country,Taiwan
+2026-12-18,Taylorsville Utah Temple,447,1,state,Utah
+2026-12-18,Tegucigalpa Honduras Temple,21,2,country,Honduras
+2026-12-18,The Gila Valley Arizona Temple,68,0,state,Arizona
+2026-12-18,The Hague Netherlands Temple,44,0,country,Netherlands
+2026-12-18,Tijuana Mexico Temple,13,0,country,Mexico
+2026-12-18,Tokyo Japan Temple,134,1,country,Japan
+2026-12-18,Toronto Ontario Temple,31,0,country,Canada
+2026-12-18,Torreón Mexico Temple,64,0,country,Mexico
+2026-12-18,Trujillo Peru Temple,39,2,country,Peru
+2026-12-18,Tucson Arizona Temple,97,0,state,Arizona
+2026-12-18,Tuxtla Gutiérrez Mexico Temple,0,0,country,Mexico
+2026-12-18,Twin Falls Idaho Temple,108,0,state,Idaho
+2026-12-18,Urdaneta Philippines Temple,216,17,country,Philippines
+2026-12-18,Vancouver British Columbia Temple,33,0,country,Canada
+2026-12-18,Veracruz Mexico Temple,11,0,country,Mexico
+2026-12-18,Vernal Utah Temple,107,0,state,Utah
+2026-12-18,Washington D.C. Temple,125,1,state,Maryland
+2026-12-18,Wichita Kansas Temple,73,1,state,Kansas
+2026-12-18,Willamette Valley Oregon Temple,78,0,state,Oregon
+2026-12-18,Winter Quarters Nebraska Temple,73,0,state,Nebraska
+2026-12-18,Yigo Guam Temple,6,0,country,Guam
+2026-12-18,Yorba Linda California Temple,78,0,state,California
