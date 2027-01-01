@@ -145,3 +145,4 @@ date,estimated_annual_new_eligibility_cohort,status
 2026-12-28,508115.736986,interpolated_between_known_proxies
 2026-12-29,508407.824658,interpolated_between_known_proxies
 2026-12-30,508699.912329,interpolated_between_known_proxies
+2026-12-31,508992.0,known_lagged_year_end_proxy
